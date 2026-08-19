@@ -1,0 +1,22 @@
+# Cloudflare Pages — переадресация со старых адресов сайта
+# Формат: откуда  куда  код
+#
+# ВАЖНО: Cloudflare Pages сам отдаёт price.html по адресу /price,
+# поэтому старые адреса /price, /about, /contacts и т.д. работают
+# без единой строчки здесь. Прописывать их НЕЛЬЗЯ — получится
+# бесконечная переадресация, потому что Pages в обратную сторону
+# уводит /price.html на /price.
+#
+# Прописываем только разделы /catalog/... — таких файлов нет,
+# и без этих правил они отдадут 404.
+
+/catalog/welded-masonry-mesh       /setka-kladochnaya        301
+/catalog/welded-road-mesh          /setka-dorozhnaya          301
+/catalog/welded-reinforcing-mesh   /setka-armaturnaya         301
+/catalog/welded-roll-mesh          /setka-rulonnaya           301
+/catalog/welded-roll-mesh/*        /setka-rulonnaya           301
+/catalog/chain-link-mesh           /setka-rabica              301
+/catalog/metal-fence-posts         /stolby-zabornye           301
+/catalog/wire-rods                 /prutki-provoloka          301
+/catalog/wire-knitting             /provoloka-vyazalnaya      301
+/catalog/woven-mesh                /setka-tkanaya             301

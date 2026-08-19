@@ -1,0 +1,35 @@
+# Cloudflare Pages — заголовки ответа
+# Заменяет раздел кэширования и безопасности из .htaccess
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Страницы — всегда свежие, чтобы правки цен были видны сразу
+/*.html
+  Cache-Control: no-cache, must-revalidate
+
+# Оформление и скрипты
+/assets/css/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/js/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Шрифты
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Картинки
+/assets/img/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Видео — обязательно отдавать по частям, иначе ролик не начнёт играть
+/assets/video/*
+  Cache-Control: public, max-age=31536000, immutable
+  Accept-Ranges: bytes
+
+# Прайс-листы
+/assets/files/*
+  Cache-Control: public, max-age=86400

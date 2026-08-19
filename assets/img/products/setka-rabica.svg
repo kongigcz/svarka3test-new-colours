@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Сетка плетёная рабица 50х50, проволока 1,8 мм">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a212a"/>
+      <stop offset="1" stop-color="#0b0e12"/>
+    </linearGradient>
+    <linearGradient id="wv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#454e59"/>
+      <stop offset="0.3" stop-color="#e3ebf3"/>
+      <stop offset="0.52" stop-color="#b3c0cd"/>
+      <stop offset="0.75" stop-color="#7f8d9c"/>
+      <stop offset="1" stop-color="#454e59"/>
+    </linearGradient>
+    <linearGradient id="wh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#454e59"/>
+      <stop offset="0.3" stop-color="#e3ebf3"/>
+      <stop offset="0.52" stop-color="#b3c0cd"/>
+      <stop offset="0.75" stop-color="#7f8d9c"/>
+      <stop offset="1" stop-color="#454e59"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.62"/>
+    </radialGradient>
+    <radialGradient id="arc" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff8a3d" stop-opacity="0.34"/>
+      <stop offset="0.45" stop-color="#f4610b" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#f4610b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g filter="url(#sh)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -114.29 0 L 0 114.29 L -114.29 228.57 L 0 342.86 L -114.29 457.14 L 0 571.43 L -114.29 685.71 L 0 800 L -114.29 914.29" stroke="url(#wh)" stroke-width="4.11"/>
+    <path d="M 0 -114.29 L 114.29 0 L 0 114.29 L 114.29 228.57 L 0 342.86 L 114.29 457.14 L 0 571.43 L 114.29 685.71 L 0 800 L 114.29 914.29" stroke="url(#wv)" stroke-width="4.11"/>
+    <path d="M 114.29 0 L 228.57 114.29 L 114.29 228.57 L 228.57 342.86 L 114.29 457.14 L 228.57 571.43 L 114.29 685.71 L 228.57 800 L 114.29 914.29" stroke="url(#wh)" stroke-width="4.11"/>
+    <path d="M 228.57 -114.29 L 342.86 0 L 228.57 114.29 L 342.86 228.57 L 228.57 342.86 L 342.86 457.14 L 228.57 571.43 L 342.86 685.71 L 228.57 800 L 342.86 914.29" stroke="url(#wv)" stroke-width="4.11"/>
+    <path d="M 342.86 0 L 457.14 114.29 L 342.86 228.57 L 457.14 342.86 L 342.86 457.14 L 457.14 571.43 L 342.86 685.71 L 457.14 800 L 342.86 914.29" stroke="url(#wh)" stroke-width="4.11"/>
+    <path d="M 457.14 -114.29 L 571.43 0 L 457.14 114.29 L 571.43 228.57 L 457.14 342.86 L 571.43 457.14 L 457.14 571.43 L 571.43 685.71 L 457.14 800 L 571.43 914.29" stroke="url(#wv)" stroke-width="4.11"/>
+    <path d="M 571.43 0 L 685.71 114.29 L 571.43 228.57 L 685.71 342.86 L 571.43 457.14 L 685.71 571.43 L 571.43 685.71 L 685.71 800 L 571.43 914.29" stroke="url(#wh)" stroke-width="4.11"/>
+    <path d="M 685.71 -114.29 L 800 0 L 685.71 114.29 L 800 228.57 L 685.71 342.86 L 800 457.14 L 685.71 571.43 L 800 685.71 L 685.71 800 L 800 914.29" stroke="url(#wv)" stroke-width="4.11"/>
+    <path d="M 800 0 L 914.29 114.29 L 800 228.57 L 914.29 342.86 L 800 457.14 L 914.29 571.43 L 800 685.71 L 914.29 800 L 800 914.29" stroke="url(#wh)" stroke-width="4.11"/>
+    <path d="M 914.29 -114.29 L 1028.57 0 L 914.29 114.29 L 1028.57 228.57 L 914.29 342.86 L 1028.57 457.14 L 914.29 571.43 L 1028.57 685.71 L 914.29 800 L 1028.57 914.29" stroke="url(#wv)" stroke-width="4.11"/>
+    <path d="M 1028.57 0 L 1142.86 114.29 L 1028.57 228.57 L 1142.86 342.86 L 1028.57 457.14 L 1142.86 571.43 L 1028.57 685.71 L 1142.86 800 L 1028.57 914.29" stroke="url(#wh)" stroke-width="4.11"/>
+  </g>
+  <circle cx="576" cy="180" r="160" fill="url(#arc)"/>
+  <rect width="800" height="600" fill="url(#vig)"/>
+
+</svg>

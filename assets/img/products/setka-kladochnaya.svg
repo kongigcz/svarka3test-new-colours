@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Сетка сварная кладочная 50х50, проволока 3 ВР-1">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a212a"/>
+      <stop offset="1" stop-color="#0b0e12"/>
+    </linearGradient>
+    <linearGradient id="wv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3d444d"/>
+      <stop offset="0.3" stop-color="#cfd6de"/>
+      <stop offset="0.52" stop-color="#9aa5b1"/>
+      <stop offset="0.75" stop-color="#6f7985"/>
+      <stop offset="1" stop-color="#3d444d"/>
+    </linearGradient>
+    <linearGradient id="wh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d444d"/>
+      <stop offset="0.3" stop-color="#cfd6de"/>
+      <stop offset="0.52" stop-color="#9aa5b1"/>
+      <stop offset="0.75" stop-color="#6f7985"/>
+      <stop offset="1" stop-color="#3d444d"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.62"/>
+    </radialGradient>
+    <radialGradient id="arc" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff8a3d" stop-opacity="0.34"/>
+      <stop offset="0.45" stop-color="#f4610b" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#f4610b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <rect x="-30" y="-70.67" width="860" height="8" rx="4" fill="url(#wh)"/>
+    <rect x="-30" y="62.67" width="860" height="8" rx="4" fill="url(#wh)"/>
+    <rect x="-30" y="196" width="860" height="8" rx="4" fill="url(#wh)"/>
+    <rect x="-30" y="329.33" width="860" height="8" rx="4" fill="url(#wh)"/>
+    <rect x="-30" y="462.67" width="860" height="8" rx="4" fill="url(#wh)"/>
+    <rect x="-30" y="596" width="860" height="8" rx="4" fill="url(#wh)"/>
+    <rect x="-30" y="729.33" width="860" height="8" rx="4" fill="url(#wh)"/>
+    <rect x="-70.67" y="-30" width="8" height="660" rx="4" fill="url(#wv)"/>
+    <rect x="62.67" y="-30" width="8" height="660" rx="4" fill="url(#wv)"/>
+    <rect x="196" y="-30" width="8" height="660" rx="4" fill="url(#wv)"/>
+    <rect x="329.33" y="-30" width="8" height="660" rx="4" fill="url(#wv)"/>
+    <rect x="462.67" y="-30" width="8" height="660" rx="4" fill="url(#wv)"/>
+    <rect x="596" y="-30" width="8" height="660" rx="4" fill="url(#wv)"/>
+    <rect x="729.33" y="-30" width="8" height="660" rx="4" fill="url(#wv)"/>
+  </g>
+  <g opacity="0.5">
+    <circle cx="-66.67" cy="-66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="66.67" cy="-66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="200" cy="-66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="333.33" cy="-66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="466.67" cy="-66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="600" cy="-66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="733.33" cy="-66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="-66.67" cy="66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="66.67" cy="66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="200" cy="66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="333.33" cy="66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="466.67" cy="66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="600" cy="66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="733.33" cy="66.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="-66.67" cy="200" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="66.67" cy="200" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="200" cy="200" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="333.33" cy="200" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="466.67" cy="200" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="600" cy="200" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="733.33" cy="200" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="-66.67" cy="333.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="66.67" cy="333.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="200" cy="333.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="333.33" cy="333.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="466.67" cy="333.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="600" cy="333.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="733.33" cy="333.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="-66.67" cy="466.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="66.67" cy="466.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="200" cy="466.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="333.33" cy="466.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="466.67" cy="466.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="600" cy="466.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="733.33" cy="466.67" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="-66.67" cy="600" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="66.67" cy="600" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="200" cy="600" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="333.33" cy="600" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="466.67" cy="600" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="600" cy="600" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="733.33" cy="600" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="-66.67" cy="733.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="66.67" cy="733.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="200" cy="733.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="333.33" cy="733.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="466.67" cy="733.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="600" cy="733.33" r="2" fill="#e8eef5" opacity="0.35"/>
+    <circle cx="733.33" cy="733.33" r="2" fill="#e8eef5" opacity="0.35"/>
+  </g>
+  <circle cx="592" cy="168" r="153.33" fill="url(#arc)"/>
+  <rect width="800" height="600" fill="url(#vig)"/>
+
+</svg>
